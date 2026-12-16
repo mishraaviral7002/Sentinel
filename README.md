@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <img src="assets/banner.svg" alt="Sentinel. Engineering, understood." width="100%">
 </p>
@@ -46,16 +47,9 @@ Sentinel is in the design stage and development is about to begin. This README w
 
 ## Repository
 
-```
-SENTINEL/
-├── assets/
-│   ├── banner.svg
-│   ├── typing.svg
-│   ├── verbs.svg
-│   ├── engine.svg
-│   ├── stack.svg
-│   └── divider.svg
-└── README.md
-```
 
 _This structure will expand as development starts._
+=======
+# Sentinel
+Intelligent Software Issue Analysis Platform
+>>>>>>> 2a30184dd4c3a0048941bc1a51d7394c3897335d
